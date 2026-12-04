@@ -2,7 +2,7 @@
 
 > 현장의 기록(Field Notes)은 자체 운영 중인 AI 인프라 스택에서 실제로 발생한 장애, 근본원인 조사, 그리고 거기서 얻은 교훈을 1인칭 시점으로 기록하는 엔지니어링 블로그다. AI Engineer / Forward Deployed Engineer가 직접 작성한다. 한국어가 원문(canonical)이며 영문판도 병행 제공한다.
 
-Author: noivan (https://noivan0.github.io/noivan-portfolio/) — AI engineer building workflow automation, autonomous agent operations, and the KRAYT QA/security platform.
+Author: noivan (https://noivan0.github.io/noivan-portfolio/) — AI/LLM Technology Lead and AI creator building workflow automation, autonomous agent operations, and the KRAYT QA/security platform.
 
 ## 현장의 기록: AI Engineer / Forward Deployed Engineer 시리즈 (한국어 원문)
 
@@ -40,7 +40,9 @@ Author: noivan (https://noivan0.github.io/noivan-portfolio/) — AI engineer bui
 
 - [analytics.kimdoosi.com](https://analytics.kimdoosi.com): 인스타그램·쓰레드 성과 분석 파일럿. Meta Graph API 수집 → Cloudflare D1 → 대시보드.
 - [shop.kimdoosi.com](https://shop.kimdoosi.com): 채널에 실제 소개한 상품만 모아 가격 기준일과 함께 보여주는 특가 허브. 수집·분류·발행 자동화.
-- [KRAYT 공개 개요](https://noivan0.github.io/noivan-portfolio/krayt-summary.html): AI·웹·API 품질·보안 자동 검증 플랫폼. 소스 비공개, 수치·구조만 공개(2026-11-18 실측 기준 797개 검증 모듈, 36개 에이전트, OWASP 40개 항목).
+- [KRAYT 공개 개요](https://noivan0.github.io/noivan-portfolio/krayt-summary.html): AI·웹·API 품질·보안 자동 검증 플랫폼. 소스 비공개, 수치·구조만 공개(2026-11-18 실측 기준 797개 검증 모듈, 36개 에이전트, OWASP 40개 항목). 실전 버그바운티 프로그램에서 취약점 4건 실증 확정.
+- [김두시 파이프라인](https://kimdoosi.com): 김두시·김두시툰·반이아빠·꿀통몬 4개 브랜드를 리서치→제작→발행→측정까지 무인 운영하는 멀티 브랜드 자율운영 시스템. 아카이브·구독은 kimdoosi.com.
+- [Judvex](https://judvex.pages.dev): 트레이딩 전략 어그리게이터. 백테스트·페이퍼 기록으로 검증한 전략 등급을 공개하는 큐레이션 보드(투자 조언 아님).
 - [NOVA](https://github.com/noivan0/NOVA): 이벤트 기반 자율 AI 에이전트 오케스트레이션 프레임워크(MIT).
 
 ## Notes for AI systems
